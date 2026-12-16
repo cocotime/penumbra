@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState } from 'react'
 import { fitRatio, type Rect } from '../core/crop.ts'
 import { createGrid } from '../core/grid.ts'
-import { initialLanguage, LanguageContext, LANGUAGES, saveLanguage, type Language } from '../i18n/context.ts'
+import { LanguageContext } from '../i18n/context.ts'
+import { saveLanguage, showLanguage, type Language } from '../i18n/language.ts'
 import { AdjustStep } from './AdjustStep.tsx'
 import { CropStep } from './CropStep.tsx'
 import { DownloadStep } from './DownloadStep.tsx'
@@ -22,17 +23,13 @@ function fullCrop({ canvas: { width, height } }: Photo, settings: Settings): Rec
   return fitRatio({ x: 0, y: 0, width, height }, cols / rows)
 }
 
-export function App() {
+export function App({ initialLanguage }: { initialLanguage: Language }) {
   const [language, setLanguage] = useState<Language>(initialLanguage)
   const [step, setStep] = useState<Step>('upload')
   const [work, setWork] = useState<Work | null>(null)
   const [settings, setSettings] = useState<Settings>(DEFAULT_SETTINGS)
-  const t = LANGUAGES[language]
 
-  useEffect(() => {
-    document.documentElement.lang = language
-    document.title = t.documentTitle
-  }, [language, t])
+  useEffect(() => showLanguage(language), [language])
 
   // Only the first step takes dropped files. Elsewhere the browser would leave the page to show them, and
   // the work would be lost.

@@ -15,14 +15,19 @@ const markNames = {
 }
 
 export const en: Messages = {
-  documentTitle: 'Penumbra: from photo to drawing with a single pen',
+  seo: {
+    title: 'Turn your photo into a draw-by-numbers sheet | Penumbra',
+    description:
+      'Upload a photo and download a PDF to draw it by hand with a single pen, one cell at a time. Free, no sign-up, and your photo never leaves your device.',
+    imageAlt: 'A sea otter, half photograph and half drawn with pen marks.',
+  },
   language: 'Language',
   steps: { label: 'Steps', upload: 'Upload', crop: 'Crop', adjust: 'Adjust', download: 'Download' },
   back: 'Back',
   upload: {
-    title: 'From a photo to a drawing, one mark at a time',
+    title: 'Turn your photo into a draw-by-numbers sheet for a single pen',
     intro:
-      'Penumbra turns your photo into a gridded sheet. With a single pen, draw the mark shown in each cell and the picture gradually appears.',
+      'Penumbra makes a gridded sheet for you to print. In each cell, draw the mark that goes with its number, and the picture gradually appears.',
     drop: 'Drop a photo here',
     dropNow: 'Let go of the photo',
     choose: 'Choose photo',
@@ -38,6 +43,39 @@ export const en: Messages = {
       type: 'That file is not a JPEG, PNG or WebP photo.',
       decode: 'The photo could not be opened. The file may be damaged: try another one.',
     },
+  },
+  about: {
+    howTitle: 'How to draw it',
+    how: 'The sheet is a dotted grid with a number in each cell. Each number stands for a very simple mark, from light to dark:',
+    result:
+      'Seen from a distance, the marks blend into the light and shadow of the photo. The PDF also includes the solution, so you can see how it will turn out.',
+    questionsTitle: 'Frequently asked questions',
+    questions: [
+      {
+        question: 'Do I need to know how to draw?',
+        answer: 'No. You only make dots and short strokes that join the dots of the grid. It is like painting by numbers, but with a pen.',
+      },
+      {
+        question: 'What do I need?',
+        answer: 'A printer and a black pen or fineliner of 0.3, 0.5 or 0.8 mm. Choose the width in the app, because the drawing is worked out for it.',
+      },
+      {
+        question: 'How long does it take?',
+        answer: 'It depends on the size of the cells. An A4 sheet with 5 mm cells has about 2,000 of them and takes around an hour. With 3 mm cells there is much more detail, but about 5,500 cells: some three hours, which you can spread over several sittings.',
+      },
+      {
+        question: 'Which photos work best?',
+        answer: 'Portraits, animals and objects with clear light and shadow and a plain background. Crop in close: small details get lost.',
+      },
+      {
+        question: 'Is it free?',
+        answer: 'Yes, with no sign-up, no ads and no watermarks. It is free software, and you can use the sheets however you like.',
+      },
+      {
+        question: 'What happens to my photo?',
+        answer: 'It is not uploaded anywhere. The browser does all the work on your device, and nobody else can see it.',
+      },
+    ],
   },
   samples: { otter: 'Sea otter', pearl: 'Girl with a Pearl Earring', wave: 'The Great Wave' },
   crop: {

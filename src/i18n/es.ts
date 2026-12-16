@@ -27,14 +27,20 @@ const testSheet: TestSheetTexts = {
 }
 
 export const es = {
-  documentTitle: 'Penumbra: de foto a dibujo con un solo bolígrafo',
+  /** What search engines and link previews show. */
+  seo: {
+    title: 'Convierte tu foto en un dibujo por números | Penumbra',
+    description:
+      'Sube una foto y descarga un PDF para dibujarla a mano con un solo bolígrafo, celda a celda. Gratis, sin registro y sin que la foto salga de tu dispositivo.',
+    imageAlt: 'Una nutria marina, mitad fotografía y mitad dibujada con marcas de bolígrafo.',
+  },
   language: 'Idioma',
   steps: { label: 'Pasos', upload: 'Subir', crop: 'Encuadrar', adjust: 'Ajustar', download: 'Descargar' },
   back: 'Atrás',
   upload: {
-    title: 'De una foto a un dibujo, marca a marca',
+    title: 'Convierte tu foto en un dibujo por números con un solo bolígrafo',
     intro:
-      'Penumbra convierte tu foto en una lámina cuadriculada. Con un solo bolígrafo, dibuja en cada celda la marca que se indica y la imagen irá apareciendo.',
+      'Penumbra crea una lámina cuadriculada para imprimir. Dibuja en cada celda la marca que indica su número y la imagen irá apareciendo.',
     drop: 'Arrastra aquí una foto',
     dropNow: 'Suelta la foto',
     choose: 'Elegir foto',
@@ -50,6 +56,39 @@ export const es = {
       type: 'Ese archivo no es una foto JPEG, PNG o WebP.',
       decode: 'No se ha podido abrir la foto. Puede que el archivo esté dañado: prueba con otra.',
     },
+  },
+  about: {
+    howTitle: 'Cómo se dibuja',
+    how: 'La lámina es una cuadrícula de puntos con un número en cada celda. Cada número es una marca muy sencilla, de más clara a más oscura:',
+    result:
+      'Vistas de lejos, las marcas se funden y forman las luces y las sombras de la foto. El PDF incluye también la solución, para que veas cómo quedará.',
+    questionsTitle: 'Preguntas frecuentes',
+    questions: [
+      {
+        question: '¿Hay que saber dibujar?',
+        answer: 'No. Solo hay que hacer puntos y rayas cortas, uniendo los puntos de la cuadrícula. Es como pintar por números, pero con un bolígrafo.',
+      },
+      {
+        question: '¿Qué necesito?',
+        answer: 'Una impresora y un bolígrafo o rotulador negro de 0,3, 0,5 o 0,8 mm. Elige el grosor en la aplicación, porque el dibujo se calcula para él.',
+      },
+      {
+        question: '¿Cuánto se tarda?',
+        answer: 'Depende del tamaño de las celdas. Un A4 con celdas de 5 mm tiene unas 2.000 y lleva alrededor de una hora. Con celdas de 3 mm hay mucho más detalle, pero son unas 5.500: unas tres horas, que puedes repartir en varios ratos.',
+      },
+      {
+        question: '¿Qué fotos quedan mejor?',
+        answer: 'Retratos, animales y objetos con luces y sombras claras, y con un fondo sencillo. Encuadra de cerca: los detalles pequeños se pierden.',
+      },
+      {
+        question: '¿Es gratis?',
+        answer: 'Sí, sin registro, sin anuncios y sin marcas de agua. Es software libre, y puedes usar las láminas como quieras.',
+      },
+      {
+        question: '¿Qué pasa con mi foto?',
+        answer: 'No se sube a ningún sitio. El navegador hace todos los cálculos en tu dispositivo, y nadie más puede verla.',
+      },
+    ],
   },
   samples: { otter: 'Nutria marina', pearl: 'La joven de la perla', wave: 'La gran ola' },
   crop: {

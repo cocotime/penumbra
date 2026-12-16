@@ -78,7 +78,10 @@ pnpm preview     # serves dist/, with the real Content Security Policy
 | `src/render/` | Draws a sheet on a canvas or in a PDF |
 | `src/ui/` | The four steps of the interface (React and Tailwind) |
 | `src/i18n/` | Texts in Spanish and English, including those of the PDF |
+| `build/` | Writes one static page per language, with its texts and search engine data |
 | `tests/` | Unit tests, with synthetic images |
+
+The public address is set in [`site.config.ts`](site.config.ts).
 
 ## Licence
 

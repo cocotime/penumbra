@@ -1,5 +1,6 @@
 import type { Messages } from '../i18n/es.ts'
-import { formatDuration, formatNumber, type Language } from '../i18n/context.ts'
+import { formatDuration, formatNumber } from '../i18n/context.ts'
+import type { Language } from '../i18n/language.ts'
 import type { PaperId } from '../core/grid.ts'
 import type { Sheet } from '../core/pipeline.ts'
 import { solutionPng } from '../render/canvas.ts'

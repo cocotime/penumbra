@@ -1,29 +1,6 @@
 import { createContext, useContext } from 'react'
-import { en } from './en.ts'
-import { es, type Messages } from './es.ts'
-
-export const LANGUAGES = { es, en } as const satisfies Record<string, Messages>
-export type Language = keyof typeof LANGUAGES
-
-const STORAGE_KEY = 'penumbra.language'
-
-export function initialLanguage(): Language {
-  try {
-    const saved = localStorage.getItem(STORAGE_KEY)
-    if (saved === 'es' || saved === 'en') return saved
-  } catch {
-    // Storage can be blocked; the browser language is a good enough answer.
-  }
-  return navigator.language.toLowerCase().startsWith('es') ? 'es' : 'en'
-}
-
-export function saveLanguage(language: Language): void {
-  try {
-    localStorage.setItem(STORAGE_KEY, language)
-  } catch {
-    // Same as above: the choice just will not be remembered.
-  }
-}
+import type { Messages } from './es.ts'
+import { LANGUAGES, type Language } from './language.ts'
 
 export const LanguageContext = createContext<Language>('en')
 

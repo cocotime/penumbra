@@ -36,6 +36,6 @@ All in the public domain, reduced from the copies on Wikimedia Commons.
 
 | File | Work | Source |
 |---|---|---|
-| `otter.jpg` | *Sea Otter Surprise*, Erin Strand / U.S. Fish and Wildlife Service (cropped) | [Commons](https://commons.wikimedia.org/wiki/File:Sea_Otter_Surprise_(53611654245).jpg) |
+| `otter.jpg` | *Sea Otter Surprise*, Erin Strand / U.S. Fish and Wildlife Service (cropped; also in `public/social-*.jpg`) | [Commons](https://commons.wikimedia.org/wiki/File:Sea_Otter_Surprise_(53611654245).jpg) |
 | `pearl.jpg` | Johannes Vermeer, *Girl with a Pearl Earring*, c. 1665 | [Commons](https://commons.wikimedia.org/wiki/File:1665_Girl_with_a_Pearl_Earring.jpg) |
 | `wave.jpg` | Katsushika Hokusai, *The Great Wave off Kanagawa*, c. 1831 | [Commons](https://commons.wikimedia.org/wiki/File:Great_Wave_off_Kanagawa2.jpg) |

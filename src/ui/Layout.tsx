@@ -1,7 +1,7 @@
-import { useMessages, type Language } from '../i18n/context.ts'
+import { SOURCE_URL } from '../../site.config.ts'
+import { useMessages } from '../i18n/context.ts'
+import type { Language } from '../i18n/language.ts'
 import { Logo } from './Logo.tsx'
-
-const SOURCE_URL = 'https://github.com/cocotime/penumbra'
 
 const STEPS = ['upload', 'crop', 'adjust', 'download'] as const
 export type Step = (typeof STEPS)[number]

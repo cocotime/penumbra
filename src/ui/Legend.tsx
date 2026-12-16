@@ -4,8 +4,10 @@ import type { Sheet } from '../core/pipeline.ts'
 import { useMessages } from '../i18n/context.ts'
 import { paintMark } from '../render/geometry.ts'
 
+type LegendSheet = Pick<Sheet, 'legend' | 'penMm' | 'grid'>
+
 /** Which mark goes with each number, as printed at the top of the template. */
-export function Legend({ sheet }: { sheet: Sheet }) {
+export function Legend({ sheet }: { sheet: LegendSheet }) {
   const t = useMessages()
   return (
     <ul className="flex flex-wrap gap-x-5 gap-y-4">
@@ -24,7 +26,7 @@ export function Legend({ sheet }: { sheet: Sheet }) {
   )
 }
 
-function MarkIcon({ mark, sheet }: { mark: MarkId; sheet: Sheet }) {
+function MarkIcon({ mark, sheet }: { mark: MarkId; sheet: LegendSheet }) {
   const { cellMm } = sheet.grid
   const shapes: ReactNode[] = []
   paintMark(

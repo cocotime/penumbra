@@ -3,6 +3,8 @@ import react from '@vitejs/plugin-react'
 import { fileURLToPath } from 'node:url'
 import type { Plugin } from 'vite'
 import { defineConfig } from 'vitest/config'
+import { prerender } from './build/prerender.ts'
+import { SITE_URL } from './site.config.ts'
 
 const CSP = [
   "default-src 'none'",
@@ -28,9 +30,9 @@ const contentSecurityPolicy: Plugin = {
 const empty = fileURLToPath(new URL('./src/render/unused-jspdf-extra.ts', import.meta.url))
 
 export default defineConfig({
-  // Relative, so the build works in a subfolder (GitHub Pages) as well as at the root.
-  base: './',
-  plugins: [react(), tailwindcss(), contentSecurityPolicy],
+  // Absolute, because the pages of each language sit at different depths.
+  base: new URL(SITE_URL).pathname,
+  plugins: [react(), tailwindcss(), contentSecurityPolicy, prerender()],
   resolve: {
     // jsPDF only needs these for HTML and SVG input, which Penumbra never uses.
     alias: { html2canvas: empty, canvg: empty, dompurify: empty },
