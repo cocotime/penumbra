@@ -1,0 +1,57 @@
+@import '@fontsource-variable/atkinson-hyperlegible-next/wght.css';
+@import '@fontsource/bricolage-grotesque/latin-700.css';
+@import 'react-easy-crop/react-easy-crop.css';
+@import 'tailwindcss';
+
+/* Colour tokens: white paper, near-black text and ballpoint blue as the only accent. */
+:root {
+  color-scheme: light dark;
+  --page: light-dark(#eef0f5, #11131c);
+  --surface: light-dark(#ffffff, #1a1d2a);
+  --ink: light-dark(#15172a, #e9ebf5);
+  --muted: light-dark(#545a72, #a5abc2);
+  --line: light-dark(#ccd1df, #363b52);
+  --control: light-dark(#7a819b, #7d849f);
+  --pen: light-dark(#2442c4, #a3b4ff);
+  --on-pen: light-dark(#ffffff, #11142b);
+  --pen-soft: light-dark(#e4e9fc, #262d4d);
+  --danger: light-dark(#a3202b, #ff9d9d);
+}
+
+@theme inline {
+  --font-sans: 'Atkinson Hyperlegible Next Variable', system-ui, sans-serif;
+  --font-logo: 'Bricolage Grotesque', var(--font-sans);
+  --color-page: var(--page);
+  --color-surface: var(--surface);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-control: var(--control);
+  --color-pen: var(--pen);
+  --color-on-pen: var(--on-pen);
+  --color-pen-soft: var(--pen-soft);
+  --color-danger: var(--danger);
+}
+
+/* The guide dots of the sheet; not expressible as a readable Tailwind class. */
+@utility bg-guide-dots {
+  background-image: radial-gradient(circle, var(--line) 1px, transparent 1.4px);
+  background-size: 14px 14px;
+  background-position: center;
+}
+
+@layer base {
+  :focus-visible {
+    outline: 2px solid var(--pen);
+    outline-offset: 2px;
+  }
+  button:not(:disabled),
+  summary,
+  label:has(input) {
+    cursor: pointer;
+  }
+  input[type='range'],
+  input[type='checkbox'] {
+    accent-color: var(--pen);
+  }
+}

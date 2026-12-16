@@ -1,0 +1,23 @@
+node_modules/
+dist/
+coverage/
+*.log
+*.tsbuildinfo
+
+# Environment / secrets
+.env
+.env.*
+
+# Never commit personal photos or generated sheets
+/photos/
+*.pdf
+
+# Private working notes: kept on this computer only
+/CLAUDE.md
+/docs/PLAN.md
+.claude/
+.DS_Store
+.idea/
+.vscode/
+*.swp
+Thumbs.db
